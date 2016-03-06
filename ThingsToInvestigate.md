@@ -1,1 +1,1 @@
-[ ] Flow for type annotations
+- [ ] Flow for type annotations
