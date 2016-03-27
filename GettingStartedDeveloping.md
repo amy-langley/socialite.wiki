@@ -1,8 +1,4 @@
-# socialite
-
-Socialite will eventually be a tool for monitoring and posting to multiple social media networks.
-
-## Developing Socialite
+# Developing Socialite
 
 To get your socialite development environment runnable, you need to do the following (assuming a working version of node/git):
 
