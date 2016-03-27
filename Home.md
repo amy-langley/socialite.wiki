@@ -3,6 +3,7 @@
 Welcome to the socialite wiki!
 
 [[Things to Investigate|ThingsToInvestigate]]
+[[Getting Started Developing|GettingStartedDeveloping]]
 
 ## Projected Features
 
