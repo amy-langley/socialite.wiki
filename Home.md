@@ -12,5 +12,5 @@ Welcome to the socialite wiki!
 - [ ] [[Unified feed|UnifiedFeed]]
 - [ ] [[Trust network|TrustNetwork]]
 - [ ] [[Block list sharing|BlockListSharing]]
-- [ ] [[OAuth Integration|OAuthIntegration]]
+- [x] [[OAuth Integration|OAuthIntegration]]
 - [ ] [[Savior System|SaviorSystem]]
